@@ -1,0 +1,4 @@
+PoziviAjaxFetch.js:
+- Izložen globalni objekat PoziviAjaxFetch radi kompatibilnosti sa testovima (I1).
+- Ispravljena obrada fetch odgovora korištenjem res.json() umjesto res.text() (I6).
+- Ispravljeni pozivi interne funkcije obradiOdgovor u svim fetch metodama (I1, I6).

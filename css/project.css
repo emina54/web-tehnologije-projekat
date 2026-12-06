@@ -1,0 +1,276 @@
+html{
+    background-color: #f5f6fa;
+    font-family:'Poppins', sans-serif;
+}
+
+.sidebar{
+    background-color: #f8f9fb;
+    width: 250px;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h1{
+    color:#0044ff;
+    font-weight: bold;
+}
+
+.menu-item{
+    display:flex;
+    align-items: center;
+    gap:10px;
+    cursor: pointer;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.menu-item svg {
+  width: 30px;
+  height: 30px;
+  color: #747474
+}
+
+.menu-item p {
+  margin: 0;
+  font-size: 16px;
+  color: #747474;
+}
+
+.menu-item.active, .menu-item:hover{
+  background-color: #d6dced;
+  border-radius: 8px;
+}
+
+.menu-item.active svg,
+.menu-item.active p, .menu-item:hover svg, .menu-item:hover p{
+  color: #0044ff; /* plava boja aktivne stavke */
+  font-weight: 600;
+}
+
+.sidebar-line{
+  border: none;
+  border-top: 2px solid #747474;
+  margin: 20px 0;       /* razmak gore i dolje */
+  width: 80%;           /* dužina linije */
+  opacity: 0.6;
+}
+
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.user-icon {
+    background-color: #333333;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    margin: 0;
+    color: #333333;
+    font-weight: 600;
+}
+
+.user-status {
+    margin: 0;
+    color: #999999; /* svjetlija nijansa sive */
+    font-size: 14px;
+}
+
+
+/* Glavni layout */
+body {
+    display: flex;
+    margin: 0;
+    background-color: #f5f6fa;
+    font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+/* Glavni sadržaj */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #333333;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.new-project-btn {
+    background-color: #5B3FFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.new-project-btn:hover {
+    background-color: #4a34d1; /* tamnija nijansa */
+}
+
+/* Grid kartica */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Kartica projekta */
+.project-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    transition: box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.project-card h2 {
+    margin-top: 0;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #333333;
+}
+
+.project-card .description {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.project-card p {
+    margin: 5px 0;
+    color: #333333;
+}
+
+/* Aktivna kartica */
+.project-card.active {
+    border-top: 6px solid #5B3FFF;
+    position: relative;
+}
+
+.active-label {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background-color: #5B3FFF;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Kartica za novi scenarij */
+.project-card.new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #ccc;
+    color: #777;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.project-card.new .plus-icon {
+    font-size: 36px;
+    color: #5B3FFF;
+    margin-bottom: 8px;
+}
+
+.project-card.new:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Responzivnost */
+@media (max-width: 750px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Efekat sjene na svim karticama (tačno po specifikaciji) --- */
+.project-card:hover,
+.project-card.new:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); 
+}
+
+/* --- Poboljšan hover na kartici “Kreiraj novi scenarij” --- */
+.project-card.new {
+    transition: all 0.2s ease-in-out;
+}
+
+.project-card.new:hover {
+    border-color: #5B3FFF;
+    color: #333;
+    transform: translateY(-2px);
+}
+
+/* --- Hover efekat na dugme “+ Novi projekat” (tamnija nijansa) --- */
+.new-project-btn:hover {
+    background-color: #4a34d1; /* tamnija nijansa od osnovne plave (#5B3FFF) */
+    transition: background-color 0.2s ease-in-out;
+}
+
+
+.project-card:hover,
+.project-card.new:hover {
+    transform: translateY(-2px); /* lagano podizanje kartice */
+}
+

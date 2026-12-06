@@ -1,0 +1,152 @@
+/* Reset osnovnih margina i paddinga */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Courier Prime", "Courier New", monospace;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* --- HEADER --- */
+.header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-left h1 {
+  font-size: 16px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Dugmad u centru */
+.header-center {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-btn {
+  background-color: #dcdcdc;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Dugme "Spasi" */
+.save-btn {
+  background-color: #28a745;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.save-btn:hover {
+  background-color: #218838;
+}
+
+/* --- LAYOUT --- */
+.main-content {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+}
+
+.sidebar h2 {
+  margin-bottom: 10px;
+}
+
+.scene {
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.scene.active {
+  background-color: #E9EEFF;
+  border-left: 5px solid #5B3FFF;
+  padding-left: 10px;
+}
+
+.scene-title {
+  font-weight: bold;
+}
+
+.scene-pages {
+  font-size: 12px;
+  color: gray;
+}
+
+/* --- EDITOR --- */
+.editor {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 55);
+  line-height: 1.5em;
+}
+
+.scene-heading {
+  color: #D68A00;
+  font-weight: bold;
+  margin-bottom: 1.5em;
+}
+
+
+@media (max-width: 750px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .header-center {
+    flex-wrap: wrap;
+  }
+}

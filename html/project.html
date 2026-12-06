@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>ScenarijPro</title>
+    <link rel="stylesheet" href="../css/projects.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <h1 id="naslov-sidebar">ScenarijPro</h1>
+
+        <div class="menu-item active">
+            <p>Projekti</p>
+        </div>
+
+        <div class="menu-item">
+            <p>Statistika</p>
+        </div>
+
+        <div class="menu-item">
+            <p>Postavke</p>
+        </div>
+
+        <hr class="sidebar-line">
+
+        <div class="user-profile">
+            <div class="user-icon">U</div>
+            <div class="user-info">
+                <p class="user-name">Alex Writer</p>
+                <p class="user-status">Pro member</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GLAVNI SADRŽAJ -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Svi scenariji</h1>
+            <div class="header-actions">
+                <input type="text" placeholder="Pretraga">
+                <button class="new-project-btn">+ Novi projekat</button>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Kartica 1 (Aktivna) -->
+            <div class="project-card active">
+                <div class="active-label">Aktivan</div>
+                <h2>THE LAST STARSHIP</h2>
+                <p class="description">Sci-Fi dugometražni film</p>
+                <p><strong>Status:</strong> Druga verzija</p>
+                <p><strong>Broj stranica:</strong> 105</p>
+                <p><strong>Vrijeme posljednje izmjene:</strong> prije 2 sata</p>
+            </div>
+
+            <!-- Kartica 2 -->
+            <div class="project-card">
+                <h2>A TOWN CALLED QUIET</h2>
+                <p class="description">Misterija – TV pilot (45 min)</p>
+                <p><strong>Status:</strong> Outline završen</p>
+                <p><strong>Broj stranica:</strong> 12</p>
+                <p><strong>Vrijeme posljednje izmjene:</strong> jučer</p>
+            </div>
+
+            <!-- Kartica 3 -->
+            <div class="project-card">
+                <h2>THE ARCHITECT'S SECRET</h2>
+                <p class="description">Triler kratki film</p>
+                <p><strong>Status:</strong> Finalna verzija</p>
+                <p><strong>Broj stranica:</strong> 28</p>
+                <p><strong>Vrijeme posljednje izmjene:</strong> prije 3 tjedna</p>
+            </div>
+
+            <!-- Kartica za novi scenarij -->
+            <div class="project-card new">
+                <div class="plus-icon">+</div>
+                <p>Kreiraj novi scenarij</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
